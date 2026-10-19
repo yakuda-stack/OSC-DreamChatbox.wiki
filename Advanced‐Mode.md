@@ -13,28 +13,44 @@ Open it with the **Advanced** tab in the sidebar, or with the
 
 ```
 ┌──────────────────────────────────────────────────────────────┐
+│ ⓘ How it works                                               │
 │ ▸ Template            1 active                               │
 │ Number of strings [2]   ☐ Rotate strings every [25] sec      │
-│ AIO: [1•][2]     6 blocks, 8 connections    Reset · Clear    │
+│ AIO: [1•][2]               Reset view · Clear canvas · Back  │
 ├────────────┬───────────────────────────────────┬─────────────┤
-│  Blocks    │                                   │   Block     │
-│  Variables │            canvas                 │  inspector  │
+│ Blocks     │                                   │   Block     │
+│[Blocks|Avatar|Vars]        canvas              │  inspector  │
 │            │                                   │             │
-└────────────┴───────────────────────────────────┴─────────────┘
+├────────────┴───────────────────────────────────┴─────────────┤
+│ 6 blocks, 8 connections                                      │
+└──────────────────────────────────────────────────────────────┘
 ```
 
 | Area | Purpose |
 | --- | --- |
+| **ⓘ How it works** | Short help, folded away by default |
 | **Template** | The ten AIO templates, collapsed by default |
-| **Number of strings / Rotate** | Same settings as the All in one card |
+| **Number of strings / Rotate** | Same settings as the All in one card (see the tooltip) |
 | **AIO tabs** | One canvas per string; a dot marks a canvas with content |
-| **Blocks** | The palette, grouped; drag onto the canvas |
-| **Variables** | Every placeholder, searchable; drops in as a block |
+| **Blocks** tab | The palette, grouped and searchable; drag onto the canvas |
+| **Avatar** tab | Avatar parameters VRChat sent over OSC; drops in as a block |
+| **Vars** tab | Every placeholder, searchable; drops in as a block |
 | **Inspector** | The selected block's fields |
+| **Status line** | Blocks and connections on this canvas, plus warnings |
+
+The palette shows one tab at a time, so the open list gets the full
+height. The last tab you used is remembered.
 
 Both side panels fold away with the button in their header, leaving a
 tab at the top edge to bring them back. The canvas takes the freed
 width.
+
+**Small windows** (v1.6.9): when the window gets too narrow, the panels
+fold away by themselves — the inspector first, then the palette — and
+come back when there is room again. A panel you folded or opened by
+hand is left alone. With room for only one panel, selecting a block
+swaps the palette for the inspector; deselecting swaps back. The rows
+above the canvas wrap instead of scrolling sideways.
 
 ### Canvas controls
 
